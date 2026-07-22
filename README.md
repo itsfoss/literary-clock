@@ -1,11 +1,10 @@
-# Literary Clock — CrowPanel ESP32 4.2" E-Paper
+# Literary Clock - Display Time in Literary Quotes
 
 A clock that doesn't show numbers. Every minute, it displays a literary quote that mentions the current time, like "seventeen minutes past ten," "almost exactly at midnight," and so on, with the time phrase emphasized
 
 The code here is tested to work on a CrowPanel ESP32 4.2" e-paper display.
 
 ![Photo of the clock](docs/literary-clock.jpg)
-*(add a photo of your own build here)*
 
 The idea is inspired by [Litclock project](https://github.com/kapoorankush/litclock) and the quote database is taken from this awesome project.
 
