@@ -4,7 +4,7 @@ A clock that doesn't show numbers. Every minute, it displays a literary quote th
 
 The code here is tested to work on a CrowPanel ESP32 4.2" e-paper display.
 
-![Photo of the clock](docs/photo.jpg)
+![Photo of the clock](docs/literary-clock.jpg)
 *(add a photo of your own build here)*
 
 The idea is inspired by [Litclock project](https://github.com/kapoorankush/litclock) and the quote database is taken from this awesome project.
